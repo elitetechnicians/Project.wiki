@@ -1,1 +1,1 @@
-Welcome to the Project wiki!
+Welcome to the LifeStyle Design Wiki1
