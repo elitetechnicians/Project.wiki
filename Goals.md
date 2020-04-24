@@ -7,5 +7,6 @@
 * Introduction of a Magazine Feature where verified professional interior designers can write full fledged articles about events that they're having as well as design how-to's by August 2020
 
 *To make the website more user friendly and accomodating with a minimalist design that's 20% more responsive by July 2020
+
  
 
