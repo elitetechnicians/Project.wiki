@@ -1,1 +1,1 @@
-![Sitemap]([url=https://ibb.co/YWQQYjk][img]https://i.ibb.co/YWQQYjk/Sitemap.jpg[/img][/url])
+![Sitemap](https://i.ibb.co/YWQQYjk/Sitemap.jpg[/img][/url])
