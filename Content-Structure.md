@@ -10,10 +10,10 @@
 * Post title
 * Image Upload
 
-## Taxonomy
+## Taxonomy:
 The taxonomies of the website are primarily hierarchical in nature based on the default build on the site but when a user uploads an image, it is classified as non hierarchical. 
 
-## Page Templates
+## Page Templates:
 * Home - Comprises of a search bar directly linked to the design page as well as a selection of our designs by our in-house designers
 
 * Interior Design - Shows the full array of designs (Images) as well as specified categories once a query is made.
