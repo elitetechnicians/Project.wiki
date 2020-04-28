@@ -16,6 +16,7 @@ The search is indexed and categorized by name as well as the colour scheme the i
 * Storage Capacity to accomodate a mass influx of uploads 
 * Speedy response when uploading and/or searching for a design
 * Throughput
+* Security Assurance that user's information will be secure and won't be misused
 
 ## User roles and capabilities
 * Administrators - Developers and in-house designers who primarily supply site content
